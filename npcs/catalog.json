@@ -1,0 +1,2188 @@
+{
+  "name": "open-npc",
+  "version": "1.0.0",
+  "total": 100,
+  "pitches": [
+    26,
+    45
+  ],
+  "actions": [
+    "idle",
+    "walk",
+    "run"
+  ],
+  "directions": [
+    "down",
+    "down_right",
+    "right",
+    "up_right",
+    "up",
+    "up_left",
+    "left",
+    "down_left"
+  ],
+  "categories": [
+    {
+      "id": "01_guofeng",
+      "name": "国风仙侠",
+      "name_en": "Guofeng & Xianxia",
+      "count": 12
+    },
+    {
+      "id": "02_town_life",
+      "name": "小镇日常",
+      "name_en": "Town & Villagers",
+      "count": 10
+    },
+    {
+      "id": "03_royal_knight",
+      "name": "王国骑士",
+      "name_en": "Royal & Knights",
+      "count": 10
+    },
+    {
+      "id": "04_magic_fantasy",
+      "name": "魔法奇幻",
+      "name_en": "Magic & Fantasy",
+      "count": 10
+    },
+    {
+      "id": "05_adventure_exotic",
+      "name": "冒险异域",
+      "name_en": "Adventure & Exotic",
+      "count": 10
+    },
+    {
+      "id": "06_eastern_samurai",
+      "name": "东方武士",
+      "name_en": "Samurai & Yokai",
+      "count": 10
+    },
+    {
+      "id": "07_cute_animals",
+      "name": "萌宠精灵",
+      "name_en": "Cute Animals & Spirits",
+      "count": 10
+    },
+    {
+      "id": "08_sweet_whimsy",
+      "name": "甜品童话",
+      "name_en": "Sweets & Fairy Tale",
+      "count": 10
+    },
+    {
+      "id": "09_monsters_dark",
+      "name": "魔物暗黑",
+      "name_en": "Monsters & Dark",
+      "count": 10
+    },
+    {
+      "id": "10_scifi_steam",
+      "name": "科幻蒸汽",
+      "name_en": "Sci-Fi & Steampunk",
+      "count": 8
+    }
+  ],
+  "npcs": [
+    {
+      "id": "sun_wukong",
+      "name": "齐天大圣",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/sun_wukong",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "sword_immortal",
+      "name": "御剑仙尊",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/sword_immortal",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "lotus_vanguard",
+      "name": "莲火哪吒",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/lotus_vanguard",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "jiangshi_official",
+      "name": "湘西僵尸",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/jiangshi_official",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "panda_master",
+      "name": "功夫熊猫",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/panda_master",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "east_dragon_king",
+      "name": "东海龙王",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/east_dragon_king",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "white_serpent_lady",
+      "name": "白蛇仙子",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/white_serpent_lady",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "celestial_maiden",
+      "name": "飞天仙女",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/celestial_maiden",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "jinyiwei_blade",
+      "name": "锦衣卫",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/jinyiwei_blade",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "terracotta_general",
+      "name": "兵马俑将",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/terracotta_general",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "wuxia_swordsman",
+      "name": "白衣剑客",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/wuxia_swordsman",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "taoist_priest",
+      "name": "青袍道长",
+      "category": "01_guofeng",
+      "category_name": "国风仙侠",
+      "path": "npcs/01_guofeng/taoist_priest",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "village_ranger",
+      "name": "巡逻员",
+      "category": "02_town_life",
+      "category_name": "小镇日常",
+      "path": "npcs/02_town_life/village_ranger",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "dwarf_blacksmith",
+      "name": "矮人铁匠",
+      "category": "02_town_life",
+      "category_name": "小镇日常",
+      "path": "npcs/02_town_life/dwarf_blacksmith",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "royal_chef",
+      "name": "皇家主厨",
+      "category": "02_town_life",
+      "category_name": "小镇日常",
+      "path": "npcs/02_town_life/royal_chef",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "town_baker",
+      "name": "面包师",
+      "category": "02_town_life",
+      "category_name": "小镇日常",
+      "path": "npcs/02_town_life/town_baker",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "village_farmer",
+      "name": "麦田农夫",
+      "category": "02_town_life",
+      "category_name": "小镇日常",
+      "path": "npcs/02_town_life/village_farmer",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "tavern_innkeeper",
+      "name": "酒馆老板娘",
+      "category": "02_town_life",
+      "category_name": "小镇日常",
+      "path": "npcs/02_town_life/tavern_innkeeper",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "flower_girl",
+      "name": "卖花姑娘",
+      "category": "02_town_life",
+      "category_name": "小镇日常",
+      "path": "npcs/02_town_life/flower_girl",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "town_postman",
+      "name": "镇上邮差",
+      "category": "02_town_life",
+      "category_name": "小镇日常",
+      "path": "npcs/02_town_life/town_postman",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "clock_artisan",
+      "name": "钟表匠",
+      "category": "02_town_life",
+      "category_name": "小镇日常",
+      "path": "npcs/02_town_life/clock_artisan",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "cafe_barista",
+      "name": "咖啡师",
+      "category": "02_town_life",
+      "category_name": "小镇日常",
+      "path": "npcs/02_town_life/cafe_barista",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "iron_paladin",
+      "name": "圣骑士",
+      "category": "03_royal_knight",
+      "category_name": "王国骑士",
+      "path": "npcs/03_royal_knight/iron_paladin",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "high_king",
+      "name": "黄金国王",
+      "category": "03_royal_knight",
+      "category_name": "王国骑士",
+      "path": "npcs/03_royal_knight/high_king",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "rose_queen",
+      "name": "蔷薇王后",
+      "category": "03_royal_knight",
+      "category_name": "王国骑士",
+      "path": "npcs/03_royal_knight/rose_queen",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "dark_knight",
+      "name": "暗黑骑士",
+      "category": "03_royal_knight",
+      "category_name": "王国骑士",
+      "path": "npcs/03_royal_knight/dark_knight",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "viking_berserker",
+      "name": "维京狂战",
+      "category": "03_royal_knight",
+      "category_name": "王国骑士",
+      "path": "npcs/03_royal_knight/viking_berserker",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "valkyrie_knight",
+      "name": "圣翼女武神",
+      "category": "03_royal_knight",
+      "category_name": "王国骑士",
+      "path": "npcs/03_royal_knight/valkyrie_knight",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "dragon_lancer",
+      "name": "龙骑枪兵",
+      "category": "03_royal_knight",
+      "category_name": "王国骑士",
+      "path": "npcs/03_royal_knight/dragon_lancer",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "court_jester",
+      "name": "宫廷小丑",
+      "category": "03_royal_knight",
+      "category_name": "王国骑士",
+      "path": "npcs/03_royal_knight/court_jester",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "spartan_hoplite",
+      "name": "斯巴达勇士",
+      "category": "03_royal_knight",
+      "category_name": "王国骑士",
+      "path": "npcs/03_royal_knight/spartan_hoplite",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "valiant_hero",
+      "name": "传说勇者",
+      "category": "03_royal_knight",
+      "category_name": "王国骑士",
+      "path": "npcs/03_royal_knight/valiant_hero",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "tavern_mage",
+      "name": "见习法师",
+      "category": "04_magic_fantasy",
+      "category_name": "魔法奇幻",
+      "path": "npcs/04_magic_fantasy/tavern_mage",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "fire_archmage",
+      "name": "烈焰大法师",
+      "category": "04_magic_fantasy",
+      "category_name": "魔法奇幻",
+      "path": "npcs/04_magic_fantasy/fire_archmage",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "frost_sorceress",
+      "name": "冰霜女巫",
+      "category": "04_magic_fantasy",
+      "category_name": "魔法奇幻",
+      "path": "npcs/04_magic_fantasy/frost_sorceress",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "emerald_druid",
+      "name": "翡翠德鲁伊",
+      "category": "04_magic_fantasy",
+      "category_name": "魔法奇幻",
+      "path": "npcs/04_magic_fantasy/emerald_druid",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "plague_doctor",
+      "name": "瘟疫医生",
+      "category": "04_magic_fantasy",
+      "category_name": "魔法奇幻",
+      "path": "npcs/04_magic_fantasy/plague_doctor",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "oracle_priestess",
+      "name": "神殿祭司",
+      "category": "04_magic_fantasy",
+      "category_name": "魔法奇幻",
+      "path": "npcs/04_magic_fantasy/oracle_priestess",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "witch_apprentice",
+      "name": "见习小魔女",
+      "category": "04_magic_fantasy",
+      "category_name": "魔法奇幻",
+      "path": "npcs/04_magic_fantasy/witch_apprentice",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "star_astrologer",
+      "name": "观星学者",
+      "category": "04_magic_fantasy",
+      "category_name": "魔法奇幻",
+      "path": "npcs/04_magic_fantasy/star_astrologer",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "seraph_angel",
+      "name": "炽天使",
+      "category": "04_magic_fantasy",
+      "category_name": "魔法奇幻",
+      "path": "npcs/04_magic_fantasy/seraph_angel",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "high_elf_lord",
+      "name": "高等精灵",
+      "category": "04_magic_fantasy",
+      "category_name": "魔法奇幻",
+      "path": "npcs/04_magic_fantasy/high_elf_lord",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "pirate_captain",
+      "name": "海盗船长",
+      "category": "05_adventure_exotic",
+      "category_name": "冒险异域",
+      "path": "npcs/05_adventure_exotic/pirate_captain",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "bounty_hunter",
+      "name": "赏金猎人",
+      "category": "05_adventure_exotic",
+      "category_name": "冒险异域",
+      "path": "npcs/05_adventure_exotic/bounty_hunter",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "lone_cowboy",
+      "name": "荒野牛仔",
+      "category": "05_adventure_exotic",
+      "category_name": "冒险异域",
+      "path": "npcs/05_adventure_exotic/lone_cowboy",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "treasure_mimic_hunter",
+      "name": "寻宝大亨",
+      "category": "05_adventure_exotic",
+      "category_name": "冒险异域",
+      "path": "npcs/05_adventure_exotic/treasure_mimic_hunter",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "arctic_explorer",
+      "name": "冰川科考员",
+      "category": "05_adventure_exotic",
+      "category_name": "冒险异域",
+      "path": "npcs/05_adventure_exotic/arctic_explorer",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "sun_pharaoh",
+      "name": "太阳法老",
+      "category": "05_adventure_exotic",
+      "category_name": "冒险异域",
+      "path": "npcs/05_adventure_exotic/sun_pharaoh",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "anubis_guardian",
+      "name": "胡狼神卫",
+      "category": "05_adventure_exotic",
+      "category_name": "冒险异域",
+      "path": "npcs/05_adventure_exotic/anubis_guardian",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "mayan_astronomer",
+      "name": "玛雅星相师",
+      "category": "05_adventure_exotic",
+      "category_name": "冒险异域",
+      "path": "npcs/05_adventure_exotic/mayan_astronomer",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "scorpion_nomad",
+      "name": "毒蝎游牧民",
+      "category": "05_adventure_exotic",
+      "category_name": "冒险异域",
+      "path": "npcs/05_adventure_exotic/scorpion_nomad",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "deep_sea_diver",
+      "name": "深海潜水员",
+      "category": "05_adventure_exotic",
+      "category_name": "冒险异域",
+      "path": "npcs/05_adventure_exotic/deep_sea_diver",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "shadow_ninja",
+      "name": "暗影忍者",
+      "category": "06_eastern_samurai",
+      "category_name": "东方武士",
+      "path": "npcs/06_eastern_samurai/shadow_ninja",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "grand_shogun",
+      "name": "征夷大将军",
+      "category": "06_eastern_samurai",
+      "category_name": "东方武士",
+      "path": "npcs/06_eastern_samurai/grand_shogun",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "crimson_samurai",
+      "name": "绯红武士",
+      "category": "06_eastern_samurai",
+      "category_name": "东方武士",
+      "path": "npcs/06_eastern_samurai/crimson_samurai",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "shrine_miko",
+      "name": "神社巫女",
+      "category": "06_eastern_samurai",
+      "category_name": "东方武士",
+      "path": "npcs/06_eastern_samurai/shrine_miko",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "onmyoji_master",
+      "name": "阴阳大师",
+      "category": "06_eastern_samurai",
+      "category_name": "东方武士",
+      "path": "npcs/06_eastern_samurai/onmyoji_master",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "kitsune_mage",
+      "name": "九尾妖狐",
+      "category": "06_eastern_samurai",
+      "category_name": "东方武士",
+      "path": "npcs/06_eastern_samurai/kitsune_mage",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "kappa_monk",
+      "name": "河童水僧",
+      "category": "06_eastern_samurai",
+      "category_name": "东方武士",
+      "path": "npcs/06_eastern_samurai/kappa_monk",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "red_tengu",
+      "name": "红面大天狗",
+      "category": "06_eastern_samurai",
+      "category_name": "东方武士",
+      "path": "npcs/06_eastern_samurai/red_tengu",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "sakura_geisha",
+      "name": "樱花花魁",
+      "category": "06_eastern_samurai",
+      "category_name": "东方武士",
+      "path": "npcs/06_eastern_samurai/sakura_geisha",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "thunder_raijin",
+      "name": "雷神太鼓",
+      "category": "06_eastern_samurai",
+      "category_name": "东方武士",
+      "path": "npcs/06_eastern_samurai/thunder_raijin",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "frog_knight",
+      "name": "青蛙骑士",
+      "category": "07_cute_animals",
+      "category_name": "萌宠精灵",
+      "path": "npcs/07_cute_animals/frog_knight",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "catfolk_merchant",
+      "name": "猫人行商",
+      "category": "07_cute_animals",
+      "category_name": "萌宠精灵",
+      "path": "npcs/07_cute_animals/catfolk_merchant",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "moon_bunny_mage",
+      "name": "月兔占星师",
+      "category": "07_cute_animals",
+      "category_name": "萌宠精灵",
+      "path": "npcs/07_cute_animals/moon_bunny_mage",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "tanuki_merchant",
+      "name": "狸猫行商",
+      "category": "07_cute_animals",
+      "category_name": "萌宠精灵",
+      "path": "npcs/07_cute_animals/tanuki_merchant",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "owl_sage",
+      "name": "猫头鹰贤者",
+      "category": "07_cute_animals",
+      "category_name": "萌宠精灵",
+      "path": "npcs/07_cute_animals/owl_sage",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "turtle_paladin",
+      "name": "玄武重盾",
+      "category": "07_cute_animals",
+      "category_name": "萌宠精灵",
+      "path": "npcs/07_cute_animals/turtle_paladin",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "macaw_dancer",
+      "name": "鹦鹉舞者",
+      "category": "07_cute_animals",
+      "category_name": "萌宠精灵",
+      "path": "npcs/07_cute_animals/macaw_dancer",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "honey_bee_knight",
+      "name": "蜜蜂小骑士",
+      "category": "07_cute_animals",
+      "category_name": "萌宠精灵",
+      "path": "npcs/07_cute_animals/honey_bee_knight",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "acorn_squirrel",
+      "name": "松果松鼠侠",
+      "category": "07_cute_animals",
+      "category_name": "萌宠精灵",
+      "path": "npcs/07_cute_animals/acorn_squirrel",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "shark_buccaneer",
+      "name": "鲨鱼海盗",
+      "category": "07_cute_animals",
+      "category_name": "萌宠精灵",
+      "path": "npcs/07_cute_animals/shark_buccaneer",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "gummy_bear_warrior",
+      "name": "软糖熊战士",
+      "category": "08_sweet_whimsy",
+      "category_name": "甜品童话",
+      "path": "npcs/08_sweet_whimsy/gummy_bear_warrior",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "candy_princess",
+      "name": "糖果公主",
+      "category": "08_sweet_whimsy",
+      "category_name": "甜品童话",
+      "path": "npcs/08_sweet_whimsy/candy_princess",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "teacup_fairy",
+      "name": "茶杯精灵",
+      "category": "08_sweet_whimsy",
+      "category_name": "甜品童话",
+      "path": "npcs/08_sweet_whimsy/teacup_fairy",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "teddy_captain",
+      "name": "泰迪船长",
+      "category": "08_sweet_whimsy",
+      "category_name": "甜品童话",
+      "path": "npcs/08_sweet_whimsy/teddy_captain",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "gothic_lolita",
+      "name": "哥特人偶",
+      "category": "08_sweet_whimsy",
+      "category_name": "甜品童话",
+      "path": "npcs/08_sweet_whimsy/gothic_lolita",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "frosty_snowman",
+      "name": "欢脱雪人",
+      "category": "08_sweet_whimsy",
+      "category_name": "甜品童话",
+      "path": "npcs/08_sweet_whimsy/frosty_snowman",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "little_red_hood",
+      "name": "小红帽",
+      "category": "08_sweet_whimsy",
+      "category_name": "甜品童话",
+      "path": "npcs/08_sweet_whimsy/little_red_hood",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "head_maid",
+      "name": "庄园女仆长",
+      "category": "08_sweet_whimsy",
+      "category_name": "甜品童话",
+      "path": "npcs/08_sweet_whimsy/head_maid",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "puppet_master",
+      "name": "提线木偶师",
+      "category": "08_sweet_whimsy",
+      "category_name": "甜品童话",
+      "path": "npcs/08_sweet_whimsy/puppet_master",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "pop_idol_star",
+      "name": "闪耀偶像",
+      "category": "08_sweet_whimsy",
+      "category_name": "甜品童话",
+      "path": "npcs/08_sweet_whimsy/pop_idol_star",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "king_slime_royal",
+      "name": "史莱姆国王",
+      "category": "09_monsters_dark",
+      "category_name": "魔物暗黑",
+      "path": "npcs/09_monsters_dark/king_slime_royal",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "pumpkin_reaper",
+      "name": "南瓜死神",
+      "category": "09_monsters_dark",
+      "category_name": "魔物暗黑",
+      "path": "npcs/09_monsters_dark/pumpkin_reaper",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "ghost_bride",
+      "name": "幽灵新娘",
+      "category": "09_monsters_dark",
+      "category_name": "魔物暗黑",
+      "path": "npcs/09_monsters_dark/ghost_bride",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "imp_trickster",
+      "name": "顽皮小恶魔",
+      "category": "09_monsters_dark",
+      "category_name": "魔物暗黑",
+      "path": "npcs/09_monsters_dark/imp_trickster",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "magma_salamander",
+      "name": "熔岩蜥蜴人",
+      "category": "09_monsters_dark",
+      "category_name": "魔物暗黑",
+      "path": "npcs/09_monsters_dark/magma_salamander",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "glow_shroom_mage",
+      "name": "荧光蘑菇精",
+      "category": "09_monsters_dark",
+      "category_name": "魔物暗黑",
+      "path": "npcs/09_monsters_dark/glow_shroom_mage",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "vampire_count",
+      "name": "血族伯爵",
+      "category": "09_monsters_dark",
+      "category_name": "魔物暗黑",
+      "path": "npcs/09_monsters_dark/vampire_count",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "skeleton_pirate",
+      "name": "骷髅船长",
+      "category": "09_monsters_dark",
+      "category_name": "魔物暗黑",
+      "path": "npcs/09_monsters_dark/skeleton_pirate",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "demon_overlord",
+      "name": "深渊魔王",
+      "category": "09_monsters_dark",
+      "category_name": "魔物暗黑",
+      "path": "npcs/09_monsters_dark/demon_overlord",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "cactus_bandit",
+      "name": "仙人掌牛仔",
+      "category": "09_monsters_dark",
+      "category_name": "魔物暗黑",
+      "path": "npcs/09_monsters_dark/cactus_bandit",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "astro_bot",
+      "name": "宇航机器人",
+      "category": "10_scifi_steam",
+      "category_name": "科幻蒸汽",
+      "path": "npcs/10_scifi_steam/astro_bot",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "neon_dj_synth",
+      "name": "霓虹打碟师",
+      "category": "10_scifi_steam",
+      "category_name": "科幻蒸汽",
+      "path": "npcs/10_scifi_steam/neon_dj_synth",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "mecha_cat_pilot",
+      "name": "机甲猫机师",
+      "category": "10_scifi_steam",
+      "category_name": "科幻蒸汽",
+      "path": "npcs/10_scifi_steam/mecha_cat_pilot",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "steam_juggernaut",
+      "name": "蒸汽重甲兵",
+      "category": "10_scifi_steam",
+      "category_name": "科幻蒸汽",
+      "path": "npcs/10_scifi_steam/steam_juggernaut",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "alien_saucer_scout",
+      "name": "星际小灰人",
+      "category": "10_scifi_steam",
+      "category_name": "科幻蒸汽",
+      "path": "npcs/10_scifi_steam/alien_saucer_scout",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "cosmic_siren",
+      "name": "银河海妖",
+      "category": "10_scifi_steam",
+      "category_name": "科幻蒸汽",
+      "path": "npcs/10_scifi_steam/cosmic_siren",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "aether_alchemist",
+      "name": "以太炼金师",
+      "category": "10_scifi_steam",
+      "category_name": "科幻蒸汽",
+      "path": "npcs/10_scifi_steam/aether_alchemist",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "retro_raygun_hero",
+      "name": "复古射线侠",
+      "category": "10_scifi_steam",
+      "category_name": "科幻蒸汽",
+      "path": "npcs/10_scifi_steam/retro_raygun_hero",
+      "pitches": [
+        26,
+        45
+      ],
+      "actions": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "directions": 8,
+      "frame_size": [
+        64,
+        64
+      ]
+    }
+  ]
+}

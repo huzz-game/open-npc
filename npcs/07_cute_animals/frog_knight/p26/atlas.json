@@ -1,0 +1,71 @@
+{
+  "id": "frog_knight",
+  "name": "青蛙骑士",
+  "category": "07_cute_animals",
+  "frame_size": [
+    64,
+    64
+  ],
+  "pitch_deg": 26,
+  "pivot": [
+    32,
+    58
+  ],
+  "directions": [
+    "down",
+    "down_right",
+    "right",
+    "up_right",
+    "up",
+    "up_left",
+    "left",
+    "down_left"
+  ],
+  "animations": {
+    "idle": {
+      "sheet": "idle.png",
+      "frames": 4,
+      "fps": 6,
+      "rows": {
+        "down": 0,
+        "down_right": 1,
+        "right": 2,
+        "up_right": 3,
+        "up": 4,
+        "up_left": 5,
+        "left": 6,
+        "down_left": 7
+      }
+    },
+    "walk": {
+      "sheet": "walk.png",
+      "frames": 8,
+      "fps": 10,
+      "rows": {
+        "down": 0,
+        "down_right": 1,
+        "right": 2,
+        "up_right": 3,
+        "up": 4,
+        "up_left": 5,
+        "left": 6,
+        "down_left": 7
+      }
+    },
+    "run": {
+      "sheet": "run.png",
+      "frames": 6,
+      "fps": 13,
+      "rows": {
+        "down": 0,
+        "down_right": 1,
+        "right": 2,
+        "up_right": 3,
+        "up": 4,
+        "up_left": 5,
+        "left": 6,
+        "down_left": 7
+      }
+    }
+  }
+}
