@@ -4,14 +4,15 @@
 
 **100 位原创 3D 转 2D 像素风游戏 NPC · 8 方向 · 3 套循环动作 · 26° / 45° 双俯视角**
 
-透明底 PNG 精灵图 + 标准 `atlas.json`，非压缩直出，按题材分目录整理，可直接用于 **Unity / Godot / RPGMaker / Cocos / Phaser / H5 小游戏**。
+透明底 PNG 精灵图 + 标准 `atlas.json`，非压缩直出，按 10 大题材分目录整理，可直接用于 **Unity / Godot / RPGMaker / Cocos / Phaser / H5 小游戏**。
 
 <p>
   <img src="https://img.shields.io/badge/NPCs-100%20Characters-22c55e?style=for-the-badge" alt="100 Characters" />
   <img src="https://img.shields.io/badge/Directions-8%20Dirs-0284c7?style=for-the-badge" alt="8 Directions" />
   <img src="https://img.shields.io/badge/Actions-Idle%20%7C%20Walk%20%7C%20Run-d97706?style=for-the-badge" alt="3 Actions" />
   <img src="https://img.shields.io/badge/Perspectives-26%C2%B0%20%26%2045%C2%B0-7c3aed?style=for-the-badge" alt="2 Perspectives" />
-  <img src="https://img.shields.io/badge/License-MIT%20Open%20Source-16a34a?style=for-the-badge" alt="MIT License" />
+  <img src="https://img.shields.io/badge/Commercial-Free%20for%20Games-16a34a?style=for-the-badge" alt="Free for Commercial Games" />
+  <img src="https://img.shields.io/badge/Resale-No%20Asset%20Resale-ef4444?style=for-the-badge" alt="No Asset Resale" />
 </p>
 
 <br />
@@ -30,12 +31,97 @@
   </a>
 </p>
 
-> **如果这套免费开源素材帮到了你的独立游戏、GameJam 或原型项目，请一定顺手点一下右上角的 ⭐ Star！**
+> **如果这套开源素材帮到了你的独立游戏、GameJam 或原型项目，请一定顺手点一下右上角的 ⭐ Star！**
 > 你的每一个 Star 都是持续开源更多像素角色、道具和游戏开发工具的最大动力。
 
-<br />
+</div>
 
-<img src=".github/preview-demo.gif" width="820" alt="Open NPC 8方向与双俯视角动画演示" />
+---
+
+## 精选角色实机动画预览（1:1 原比例 · 多角度 / 多动作循环）
+
+以下 12 位精选角色均实时循环展示 **`待机 → 8 方向行走 → 奔跑`** 以及 **`26° 低俯视 ↔ 45° 高俯视`** 双视角切换（点击角色可直接跳转对应素材目录）：
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="npcs/01_guofeng/sun_wukong">
+        <img src=".github/demos/sun_wukong.gif" width="128" height="128" alt="齐天大圣" />
+      </a><br />
+      <a href="npcs/01_guofeng/sun_wukong"><sub><b>齐天大圣</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="npcs/07_cute_animals/frog_knight">
+        <img src=".github/demos/frog_knight.gif" width="128" height="128" alt="青蛙骑士" />
+      </a><br />
+      <a href="npcs/07_cute_animals/frog_knight"><sub><b>青蛙骑士</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="npcs/08_sweet_whimsy/gummy_bear_warrior">
+        <img src=".github/demos/gummy_bear_warrior.gif" width="128" height="128" alt="软糖熊战士" />
+      </a><br />
+      <a href="npcs/08_sweet_whimsy/gummy_bear_warrior"><sub><b>软糖熊战士</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="npcs/01_guofeng/panda_master">
+        <img src=".github/demos/panda_master.gif" width="128" height="128" alt="功夫熊猫" />
+      </a><br />
+      <a href="npcs/01_guofeng/panda_master"><sub><b>功夫熊猫</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="npcs/09_monsters_dark/pumpkin_reaper">
+        <img src=".github/demos/pumpkin_reaper.gif" width="128" height="128" alt="南瓜死神" />
+      </a><br />
+      <a href="npcs/09_monsters_dark/pumpkin_reaper"><sub><b>南瓜死神</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="npcs/10_scifi_steam/astro_bot">
+        <img src=".github/demos/astro_bot.gif" width="128" height="128" alt="宇航机器人" />
+      </a><br />
+      <a href="npcs/10_scifi_steam/astro_bot"><sub><b>宇航机器人</b></sub></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="npcs/10_scifi_steam/neon_dj_synth">
+        <img src=".github/demos/neon_dj_synth.gif" width="128" height="128" alt="霓虹打碟师" />
+      </a><br />
+      <a href="npcs/10_scifi_steam/neon_dj_synth"><sub><b>霓虹打碟师</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="npcs/09_monsters_dark/king_slime_royal">
+        <img src=".github/demos/king_slime_royal.gif" width="128" height="128" alt="史莱姆国王" />
+      </a><br />
+      <a href="npcs/09_monsters_dark/king_slime_royal"><sub><b>史莱姆国王</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="npcs/08_sweet_whimsy/gothic_lolita">
+        <img src=".github/demos/gothic_lolita.gif" width="128" height="128" alt="哥特人偶" />
+      </a><br />
+      <a href="npcs/08_sweet_whimsy/gothic_lolita"><sub><b>哥特人偶</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="npcs/03_royal_knight/valkyrie_knight">
+        <img src=".github/demos/valkyrie_knight.gif" width="128" height="128" alt="圣翼女武神" />
+      </a><br />
+      <a href="npcs/03_royal_knight/valkyrie_knight"><sub><b>圣翼女武神</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="npcs/08_sweet_whimsy/candy_princess">
+        <img src=".github/demos/candy_princess.gif" width="128" height="128" alt="糖果公主" />
+      </a><br />
+      <a href="npcs/08_sweet_whimsy/candy_princess"><sub><b>糖果公主</b></sub></a>
+    </td>
+    <td align="center">
+      <a href="npcs/10_scifi_steam/steam_juggernaut">
+        <img src=".github/demos/steam_juggernaut.gif" width="128" height="128" alt="蒸汽重甲兵" />
+      </a><br />
+      <a href="npcs/10_scifi_steam/steam_juggernaut"><sub><b>蒸汽重甲兵</b></sub></a>
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -113,11 +199,18 @@ git clone https://github.com/huzz-game/open-npc.git
 
 ---
 
-## 开源许可
+## 开源与商用授权说明（完全可商用 · 严禁二次倒卖）
 
-本仓库内全部 100 位像素 NPC 精灵图与 `atlas.json` 遵循 **MIT License** 开源：
-- 允许个人与商业游戏项目免费使用、修改与二次开发；
-- 不允许将本开源素材包原样重新打包倒卖。
+本仓库内全部 100 位像素 NPC 精灵图与 `atlas.json` **完全允许免费商用**，但**严格禁止将素材本身进行二次售卖**：
+
+| 使用场景 | 授权说明 |
+| :--- | :--- |
+| ✅ **个人 / 商业游戏开发与上架售卖** | **完全允许**。利用本素材制作出来的游戏（Steam、App Store、Google Play、微信/小红书小游戏、Web、独立游戏等）允许正常上线发行与商业售卖，**免版税、无分成、无需额外付费**。 |
+| ✅ **修改、二创与非商业展示** | **完全允许**。支持自由换色、重绘、拼接、用于 GameJam、教学演示、视频及直播内容。 |
+| ❌ **二次售卖素材包本身** | **严格禁止**。不得将本开源素材（原样、重新打包、改名、拆分或简单微调后）作为美术素材包/图集/素材商品进行二次售卖、付费转分发或上传至任何素材商店收费牟利。 |
+| ❌ **冒充原创版权** | **严格禁止**。不得声称本套原始素材版权归第三方所有或限制他人依据本协议使用本开源仓库。 |
+
+> **Summary (English):** Free for **personal & commercial projects** — games, apps, and videos built using these assets **may be legally published and sold commercially** with zero royalties. **Redistributing or reselling the asset pack itself** (as-is, repackaged, or lightly modified) on any marketplace or store is **strictly prohibited**.
 
 ---
 
